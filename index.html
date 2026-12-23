@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Styflix Addons</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #08090B;
+      color: #F2F2F2;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      min-height: 100vh;
+      padding: 40px 20px;
+      line-height: 1.5;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; }
+    h1 { font-size: 28px; font-weight: 700; letter-spacing: -0.02em; }
+    .sub { color: #929397; font-size: 14px; margin-top: 6px; }
+    .url-box {
+      margin-top: 24px;
+      background: #191A1D;
+      border: 1px solid #303135;
+      border-radius: 14px;
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .url-box code {
+      flex: 1;
+      font-size: 12px;
+      color: #F2F2F2;
+      word-break: break-all;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    button {
+      background: #F2F2F2;
+      color: #08090B;
+      border: none;
+      border-radius: 10px;
+      padding: 8px 14px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button:hover { opacity: 0.9; }
+    .grid {
+      margin-top: 24px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 12px;
+    }
+    .card {
+      background: #191A1D;
+      border: 1px solid #303135;
+      border-radius: 14px;
+      padding: 16px;
+    }
+    .card h3 { font-size: 14px; font-weight: 600; }
+    .card p { font-size: 12px; color: #929397; margin-top: 6px; }
+    .badge {
+      display: inline-block;
+      margin-top: 10px;
+      font-size: 11px;
+      color: #929397;
+      background: #222326;
+      border: 1px solid #303135;
+      border-radius: 6px;
+      padding: 2px 7px;
+    }
+    footer {
+      margin-top: 40px;
+      font-size: 12px;
+      color: #929397;
+      text-align: center;
+    }
+    a { color: #F2F2F2; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Styflix Addons</h1>
+    <p class="sub">Official repository feed for Styflix on Android &amp; Android TV.</p>
+    <div class="url-box">
+      <code id="repo-url">https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/repo.json</code>
+      <button onclick="copyUrl()">Copy URL</button>
+    </div>
+    <div id="grid" class="grid"></div>
+    <footer>Maintained by <a href="https://github.com/StylixXD">StylixXD</a></footer>
+  </div>
+  <script>
+    function copyUrl() {
+      navigator.clipboard.writeText(document.getElementById('repo-url').textContent);
+      const b = document.querySelector('button');
+      b.textContent = 'Copied!';
+      setTimeout(() => b.textContent = 'Copy URL', 1500);
+    }
+    fetch('repo.json').then(r => r.json()).then(d => {
+      const g = document.getElementById('grid');
+      g.innerHTML = (d.addons || []).map(a => `
+        <div class="card">
+          <h3>${a.name}</h3>
+          <p>${a.description || ''}</p>
+          <span class="badge">${a.type} · v${a.version}</span>
+        </div>
+      `).join('');
+    }).catch(() => {});
+  </script>
+</body>
+</html>
