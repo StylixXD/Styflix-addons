@@ -1,0 +1,58 @@
+{
+  "id": "com.aperture.provider.natomanga",
+  "name": "MangaNato",
+  "version": "1.0",
+  "description": "Huge English manga, manhwa & manhua library with fast JSON chapter lists and crisp WebP scans.",
+  "type": "PROVIDER_REPO",
+  "ecosystem": "aperture",
+  "baseUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/natomanga",
+  "websiteUrl": "https://www.natomanga.com",
+  "logoUrl": "https://www.natomanga.com/images/logo-manganato.webp",
+  "defaultReferer": "https://www.natomanga.com/",
+  "defaultOrigin": "https://www.natomanga.com",
+  "contentType": "manga",
+  "types": [
+    "manga"
+  ],
+  "catalogs": [
+    {
+      "type": "manga",
+      "id": "nato_popular",
+      "name": "Popular Manga"
+    },
+    {
+      "type": "manga",
+      "id": "nato_latest",
+      "name": "Latest Updates"
+    }
+  ],
+  "capabilities": [
+    "catalog",
+    "meta",
+    "chapters",
+    "pages",
+    "providers"
+  ],
+  "providers": [
+    {
+      "id": "natomanga",
+      "name": "MangaNato",
+      "types": [
+        "manga"
+      ],
+      "languages": [
+        "en"
+      ],
+      "url": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/natomanga/provider.js",
+      "format": "js",
+      "logo": "https://www.natomanga.com/images/logo-manganato.webp",
+      "description": "Huge English manga, manhwa & manhua library with fast JSON chapter lists and crisp WebP scans.",
+      "enabled": true,
+      "isNsfw": false,
+      "defaultReferer": "https://www.natomanga.com/",
+      "defaultOrigin": "https://www.natomanga.com"
+    }
+  ],
+  "supportsDirectDownload": true,
+  "isNsfw": false
+}
