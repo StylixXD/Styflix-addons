@@ -1,0 +1,58 @@
+{
+  "id": "com.aperture.provider.mangakatana",
+  "name": "MangaKatana",
+  "version": "1.1",
+  "description": "Manga & manhwa reader \u2014 huge English library with popular and latest catalogs, fast chapter lists, and direct page viewer.",
+  "type": "PROVIDER_REPO",
+  "ecosystem": "aperture",
+  "baseUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangakatana",
+  "websiteUrl": "https://mangakatana.com",
+  "logoUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangakatana/logo.png",
+  "defaultReferer": "https://mangakatana.com/",
+  "defaultOrigin": "https://mangakatana.com",
+  "contentType": "manga",
+  "types": [
+    "manga"
+  ],
+  "catalogs": [
+    {
+      "type": "manga",
+      "id": "mk_popular",
+      "name": "Popular Manga"
+    },
+    {
+      "type": "manga",
+      "id": "mk_latest",
+      "name": "Latest Chapters"
+    }
+  ],
+  "capabilities": [
+    "catalog",
+    "meta",
+    "chapters",
+    "pages",
+    "providers"
+  ],
+  "providers": [
+    {
+      "id": "mangakatana",
+      "name": "MangaKatana",
+      "types": [
+        "manga"
+      ],
+      "languages": [
+        "en"
+      ],
+      "url": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangakatana/provider.js",
+      "format": "js",
+      "logo": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangakatana/logo.png",
+      "description": "Manga & manhwa reader \u2014 huge English library with popular and latest catalogs, fast chapter lists, and direct page viewer.",
+      "enabled": true,
+      "isNsfw": false,
+      "defaultReferer": "https://mangakatana.com/",
+      "defaultOrigin": "https://mangakatana.com"
+    }
+  ],
+  "supportsDirectDownload": true,
+  "isNsfw": false
+}

@@ -7,7 +7,7 @@
   "url": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/repo-movies.json",
   "website": "https://github.com/StylixXD/Styflix-addons",
   "generatedAt": "2026-12-27",
-  "count": 6,
+  "count": 7,
   "addons": [
     {
       "slug": "hicine",
@@ -275,6 +275,58 @@
       "bytes": 1728,
       "format": "js",
       "scriptFormat": "zangetsu"
+    },
+    {
+      "slug": "archivefilms",
+      "id": "com.aperture.provider.archivefilms",
+      "name": "Archive Classics",
+      "version": "1.1",
+      "description": "Free public-domain classic movies, sci-fi, film noir, comedy & cartoons from Internet Archive with direct MP4 streams.",
+      "type": "PROVIDER_REPO",
+      "ecosystem": "aperture",
+      "logoUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/archivefilms/logo.png",
+      "manifestUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/archivefilms/manifest.json",
+      "providerUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/archivefilms/provider.js",
+      "types": [
+        "movie"
+      ],
+      "languages": [
+        "en"
+      ],
+      "capabilities": [
+        "catalog",
+        "meta",
+        "streams",
+        "providers"
+      ],
+      "supportsDirectDownload": true,
+      "safetyParam": null,
+      "skipTimings": null,
+      "bytes": 5203,
+      "contentType": "movie",
+      "catalogs": [
+        {
+          "type": "movie",
+          "id": "ia_scifi",
+          "name": "Classic Sci-Fi & Horror"
+        },
+        {
+          "type": "movie",
+          "id": "ia_noir",
+          "name": "Film Noir & Mystery"
+        },
+        {
+          "type": "movie",
+          "id": "ia_comedy",
+          "name": "Classic Comedy"
+        },
+        {
+          "type": "movie",
+          "id": "ia_cartoons",
+          "name": "Classic Cartoons"
+        }
+      ],
+      "format": "js"
     }
   ]
 }

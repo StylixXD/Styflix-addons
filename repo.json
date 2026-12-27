@@ -7,7 +7,7 @@
   "url": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/repo.json",
   "website": "https://github.com/StylixXD/Styflix-addons",
   "generatedAt": "2026-12-27",
-  "count": 13,
+  "count": 17,
   "addons": [
     {
       "slug": "hicine",
@@ -141,7 +141,7 @@
       "id": "com.aperture.provider.atsu",
       "name": "Atsumaru",
       "version": "1.5",
-      "description": "Manga and novel reader — Atsumaru (atsu.moe) with latest, trending, and binge-worthy catalogs, chapter lists, and page viewer.",
+      "description": "Manga and novel reader \u2014 Atsumaru (atsu.moe) with latest, trending, and binge-worthy catalogs, chapter lists, and page viewer.",
       "type": "PROVIDER_REPO",
       "ecosystem": "aperture",
       "logoUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/atsu/logo.png",
@@ -550,6 +550,192 @@
       "bytes": 1728,
       "format": "js",
       "scriptFormat": "zangetsu"
+    },
+    {
+      "slug": "mangadex",
+      "id": "com.aperture.provider.mangadex",
+      "name": "MangaDex",
+      "version": "1.1",
+      "description": "Official MangaDex public REST API \u2014 safe & suggestive English manga with popular, latest, and top-rated catalogs, chapters, and pages.",
+      "type": "PROVIDER_REPO",
+      "ecosystem": "aperture",
+      "logoUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangadex/logo.png",
+      "manifestUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangadex/manifest.json",
+      "providerUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangadex/provider.js",
+      "types": [
+        "manga"
+      ],
+      "languages": [
+        "en"
+      ],
+      "capabilities": [
+        "catalog",
+        "meta",
+        "chapters",
+        "pages",
+        "providers"
+      ],
+      "supportsDirectDownload": true,
+      "safetyParam": null,
+      "skipTimings": null,
+      "bytes": 9168,
+      "contentType": "manga",
+      "catalogs": [
+        {
+          "type": "manga",
+          "id": "md_popular",
+          "name": "Most Followed"
+        },
+        {
+          "type": "manga",
+          "id": "md_latest",
+          "name": "Latest Updates"
+        },
+        {
+          "type": "manga",
+          "id": "md_top",
+          "name": "Top Rated Manga"
+        }
+      ],
+      "format": "js"
+    },
+    {
+      "slug": "mangapill",
+      "id": "com.aperture.provider.mangapill",
+      "name": "MangaPill",
+      "version": "1.1",
+      "description": "Fast, clean manga reader \u2014 trending and recently updated manga with full chapter lists and crisp page viewer.",
+      "type": "PROVIDER_REPO",
+      "ecosystem": "aperture",
+      "logoUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangapill/logo.png",
+      "manifestUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangapill/manifest.json",
+      "providerUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangapill/provider.js",
+      "types": [
+        "manga"
+      ],
+      "languages": [
+        "en"
+      ],
+      "capabilities": [
+        "catalog",
+        "meta",
+        "chapters",
+        "pages",
+        "providers"
+      ],
+      "supportsDirectDownload": true,
+      "safetyParam": null,
+      "skipTimings": null,
+      "bytes": 7157,
+      "contentType": "manga",
+      "catalogs": [
+        {
+          "type": "manga",
+          "id": "mp_trending",
+          "name": "Trending Manga"
+        },
+        {
+          "type": "manga",
+          "id": "mp_recent",
+          "name": "Recently Updated"
+        }
+      ],
+      "format": "js"
+    },
+    {
+      "slug": "mangakatana",
+      "id": "com.aperture.provider.mangakatana",
+      "name": "MangaKatana",
+      "version": "1.1",
+      "description": "Manga & manhwa reader \u2014 huge English library with popular and latest catalogs, fast chapter lists, and direct page viewer.",
+      "type": "PROVIDER_REPO",
+      "ecosystem": "aperture",
+      "logoUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangakatana/logo.png",
+      "manifestUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangakatana/manifest.json",
+      "providerUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangakatana/provider.js",
+      "types": [
+        "manga"
+      ],
+      "languages": [
+        "en"
+      ],
+      "capabilities": [
+        "catalog",
+        "meta",
+        "chapters",
+        "pages",
+        "providers"
+      ],
+      "supportsDirectDownload": true,
+      "safetyParam": null,
+      "skipTimings": null,
+      "bytes": 5996,
+      "contentType": "manga",
+      "catalogs": [
+        {
+          "type": "manga",
+          "id": "mk_popular",
+          "name": "Popular Manga"
+        },
+        {
+          "type": "manga",
+          "id": "mk_latest",
+          "name": "Latest Chapters"
+        }
+      ],
+      "format": "js"
+    },
+    {
+      "slug": "archivefilms",
+      "id": "com.aperture.provider.archivefilms",
+      "name": "Archive Classics",
+      "version": "1.1",
+      "description": "Free public-domain classic movies, sci-fi, film noir, comedy & cartoons from Internet Archive with direct MP4 streams.",
+      "type": "PROVIDER_REPO",
+      "ecosystem": "aperture",
+      "logoUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/archivefilms/logo.png",
+      "manifestUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/archivefilms/manifest.json",
+      "providerUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/archivefilms/provider.js",
+      "types": [
+        "movie"
+      ],
+      "languages": [
+        "en"
+      ],
+      "capabilities": [
+        "catalog",
+        "meta",
+        "streams",
+        "providers"
+      ],
+      "supportsDirectDownload": true,
+      "safetyParam": null,
+      "skipTimings": null,
+      "bytes": 5203,
+      "contentType": "movie",
+      "catalogs": [
+        {
+          "type": "movie",
+          "id": "ia_scifi",
+          "name": "Classic Sci-Fi & Horror"
+        },
+        {
+          "type": "movie",
+          "id": "ia_noir",
+          "name": "Film Noir & Mystery"
+        },
+        {
+          "type": "movie",
+          "id": "ia_comedy",
+          "name": "Classic Comedy"
+        },
+        {
+          "type": "movie",
+          "id": "ia_cartoons",
+          "name": "Classic Cartoons"
+        }
+      ],
+      "format": "js"
     }
   ]
 }

@@ -1,0 +1,67 @@
+{
+  "id": "com.aperture.provider.archivefilms",
+  "name": "Archive Classics",
+  "version": "1.1",
+  "description": "Free public-domain classic movies, sci-fi, film noir, comedy & cartoons from Internet Archive with direct MP4 streams.",
+  "type": "PROVIDER_REPO",
+  "ecosystem": "aperture",
+  "baseUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/archivefilms",
+  "websiteUrl": "https://archive.org",
+  "logoUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/archivefilms/logo.png",
+  "defaultReferer": "https://archive.org/",
+  "defaultOrigin": "https://archive.org",
+  "contentType": "movie",
+  "types": [
+    "movie"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "ia_scifi",
+      "name": "Classic Sci-Fi & Horror"
+    },
+    {
+      "type": "movie",
+      "id": "ia_noir",
+      "name": "Film Noir & Mystery"
+    },
+    {
+      "type": "movie",
+      "id": "ia_comedy",
+      "name": "Classic Comedy"
+    },
+    {
+      "type": "movie",
+      "id": "ia_cartoons",
+      "name": "Classic Cartoons"
+    }
+  ],
+  "capabilities": [
+    "catalog",
+    "meta",
+    "streams",
+    "providers"
+  ],
+  "providers": [
+    {
+      "id": "archivefilms",
+      "name": "Archive Classics",
+      "types": [
+        "movie"
+      ],
+      "languages": [
+        "en"
+      ],
+      "url": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/archivefilms/provider.js",
+      "format": "js",
+      "logo": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/archivefilms/logo.png",
+      "description": "Free public-domain classic movies, sci-fi, film noir, comedy & cartoons from Internet Archive with direct MP4 streams.",
+      "enabled": true,
+      "isNsfw": false,
+      "defaultReferer": "https://archive.org/",
+      "defaultOrigin": "https://archive.org"
+    }
+  ],
+  "supportsDirectDownload": true,
+  "isNsfw": false
+}

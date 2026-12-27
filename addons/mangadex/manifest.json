@@ -1,0 +1,63 @@
+{
+  "id": "com.aperture.provider.mangadex",
+  "name": "MangaDex",
+  "version": "1.1",
+  "description": "Official MangaDex public REST API \u2014 safe & suggestive English manga with popular, latest, and top-rated catalogs, chapters, and pages.",
+  "type": "PROVIDER_REPO",
+  "ecosystem": "aperture",
+  "baseUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangadex",
+  "websiteUrl": "https://mangadex.org",
+  "logoUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangadex/logo.png",
+  "defaultReferer": "https://mangadex.org/",
+  "defaultOrigin": "https://mangadex.org",
+  "contentType": "manga",
+  "types": [
+    "manga"
+  ],
+  "catalogs": [
+    {
+      "type": "manga",
+      "id": "md_popular",
+      "name": "Most Followed"
+    },
+    {
+      "type": "manga",
+      "id": "md_latest",
+      "name": "Latest Updates"
+    },
+    {
+      "type": "manga",
+      "id": "md_top",
+      "name": "Top Rated Manga"
+    }
+  ],
+  "capabilities": [
+    "catalog",
+    "meta",
+    "chapters",
+    "pages",
+    "providers"
+  ],
+  "providers": [
+    {
+      "id": "mangadex",
+      "name": "MangaDex",
+      "types": [
+        "manga"
+      ],
+      "languages": [
+        "en"
+      ],
+      "url": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangadex/provider.js",
+      "format": "js",
+      "logo": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangadex/logo.png",
+      "description": "Official MangaDex public REST API \u2014 safe & suggestive English manga with popular, latest, and top-rated catalogs, chapters, and pages.",
+      "enabled": true,
+      "isNsfw": false,
+      "defaultReferer": "https://mangadex.org/",
+      "defaultOrigin": "https://mangadex.org"
+    }
+  ],
+  "supportsDirectDownload": true,
+  "isNsfw": false
+}
