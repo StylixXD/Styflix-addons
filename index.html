@@ -26,7 +26,6 @@
       --lime-soft: rgba(184, 242, 58, 0.12);
       --lime-border: rgba(184, 242, 58, 0.34);
       --radius: 22px;
-      --radius-sm: 14px;
       --font-display: "Outfit", -apple-system, BlinkMacSystemFont, sans-serif;
       --font-body: "Instrument Sans", -apple-system, BlinkMacSystemFont, sans-serif;
       --font-mono: "DM Mono", ui-monospace, SFMono-Regular, monospace;
@@ -58,12 +57,11 @@
       padding: 0 20px;
     }
 
-    /* Sticky Glass Header */
     .topbar {
       position: sticky;
       top: 0;
       z-index: 40;
-      background: rgba(8, 9, 11, 0.80);
+      background: rgba(8, 9, 11, 0.82);
       backdrop-filter: blur(18px);
       -webkit-backdrop-filter: blur(18px);
       border-bottom: 1px solid rgba(42, 44, 50, 0.7);
@@ -97,11 +95,7 @@
       background: var(--lime);
       margin-left: -4px;
     }
-    .nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
+    .nav-actions { display: flex; align-items: center; gap: 8px; }
     .btn {
       display: inline-flex;
       align-items: center;
@@ -125,13 +119,13 @@
       color: var(--on-lime);
     }
     .btn-lime:hover { background: #c5f757; border-color: #c5f757; }
-
-    /* Hero */
-    .hero {
-      padding: 56px 0 36px;
-      display: grid;
-      gap: 20px;
+    .btn-copied {
+      background: #18240A !important;
+      border-color: var(--lime) !important;
+      color: var(--lime) !important;
     }
+
+    .hero { padding: 52px 0 32px; display: grid; gap: 18px; }
     .eyebrow {
       display: inline-flex;
       align-items: center;
@@ -156,7 +150,7 @@
     h1 {
       margin: 0;
       font-family: var(--font-display);
-      font-size: clamp(34px, 6vw, 56px);
+      font-size: clamp(32px, 6vw, 54px);
       line-height: 1.05;
       letter-spacing: -0.035em;
       max-width: 16ch;
@@ -168,7 +162,6 @@
       max-width: 60ch;
     }
 
-    /* Quick Feed Bar */
     .feeds-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
@@ -188,6 +181,7 @@
       transition: border-color 180ms var(--ease), background 180ms var(--ease), transform 180ms var(--ease);
     }
     .feed-card:hover { border-color: var(--lime-border); background: var(--card-hover); transform: translateY(-1px); }
+    .feed-card:active { transform: scale(0.98); }
     .feed-card.primary { border-color: var(--lime-border); background: linear-gradient(135deg, rgba(184,242,58,0.08), var(--card)); }
     .feed-label { font-weight: 600; font-size: 14px; display: block; }
     .feed-meta { font-family: var(--font-mono); font-size: 11px; color: var(--muted); display: block; margin-top: 2px; }
@@ -199,35 +193,15 @@
       font-size: 11px;
       background: rgba(255,255,255,0.06);
       color: var(--text);
+      transition: all 180ms var(--ease);
     }
     .feed-card.primary .feed-copy { background: var(--lime); color: var(--on-lime); font-weight: 500; }
+    .feed-card.copied .feed-copy { background: #18240A; color: var(--lime); border: 1px solid var(--lime); }
 
-    /* Controls */
-    .controls {
-      margin: 28px 0 18px;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-    .search-row {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-    .search-wrap {
-      flex: 1;
-      min-width: 240px;
-      position: relative;
-      display: flex;
-      align-items: center;
-    }
-    .search-wrap svg {
-      position: absolute;
-      left: 15px;
-      color: var(--muted);
-      pointer-events: none;
-    }
+    .controls { margin: 26px 0 18px; display: flex; flex-direction: column; gap: 14px; }
+    .search-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .search-wrap { flex: 1; min-width: 240px; position: relative; display: flex; align-items: center; }
+    .search-wrap svg { position: absolute; left: 15px; color: var(--muted); pointer-events: none; }
     .search-input {
       width: 100%;
       height: 46px;
@@ -253,17 +227,8 @@
       color: var(--muted);
       pointer-events: none;
     }
-    .stats-pill {
-      font-family: var(--font-mono);
-      font-size: 12px;
-      color: var(--muted);
-      padding: 0 6px;
-    }
-    .chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
+    .stats-pill { font-family: var(--font-mono); font-size: 12px; color: var(--muted); padding: 0 6px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; }
     .chip {
       height: 36px;
       padding: 0 14px;
@@ -276,13 +241,8 @@
       transition: all 180ms var(--ease);
     }
     .chip:hover { border-color: var(--border-strong); color: var(--text); }
-    .chip.active {
-      background: var(--lime);
-      border-color: var(--lime);
-      color: var(--on-lime);
-    }
+    .chip.active { background: var(--lime); border-color: var(--lime); color: var(--on-lime); }
 
-    /* Addon Grid */
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
@@ -300,20 +260,12 @@
       transition: transform 200ms var(--ease), border-color 200ms var(--ease), background 200ms var(--ease);
       animation: fadeUp 320ms var(--ease) both;
     }
-    .card:hover {
-      transform: translateY(-2px);
-      border-color: var(--border-strong);
-      background: var(--card-hover);
-    }
+    .card:hover { transform: translateY(-2px); border-color: var(--border-strong); background: var(--card-hover); }
     @keyframes fadeUp {
       from { opacity: 0; transform: translateY(10px); }
       to { opacity: 1; transform: translateY(0); }
     }
-    .card-head {
-      display: flex;
-      align-items: center;
-      gap: 13px;
-    }
+    .card-head { display: flex; align-items: center; gap: 13px; }
     .addon-icon {
       width: 46px;
       height: 46px;
@@ -329,7 +281,7 @@
       font-size: 16px;
       color: var(--lime);
     }
-    .addon-icon img { width: 100%; height: 100%; object-fit: cover; }
+    .addon-icon img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .addon-title {
       margin: 0;
       font-family: var(--font-display);
@@ -340,6 +292,7 @@
     .addon-meta {
       display: flex;
       align-items: center;
+      flex-wrap: wrap;
       gap: 8px;
       margin-top: 2px;
       font-family: var(--font-mono);
@@ -353,18 +306,8 @@
       padding: 1px 7px;
       border-radius: 999px;
     }
-    .desc {
-      margin: 0;
-      color: var(--text-secondary);
-      font-size: 13.5px;
-      line-height: 1.5;
-      flex: 1;
-    }
-    .tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
+    .desc { margin: 0; color: var(--text-secondary); font-size: 13.5px; line-height: 1.5; flex: 1; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; }
     .tag {
       font-family: var(--font-mono);
       font-size: 10.5px;
@@ -377,14 +320,9 @@
       letter-spacing: 0.03em;
     }
     .tag.dl { color: var(--lime); border-color: var(--lime-border); background: var(--lime-soft); }
-    .card-actions {
-      display: flex;
-      gap: 8px;
-      padding-top: 4px;
-    }
+    .card-actions { display: flex; gap: 8px; padding-top: 4px; }
     .card-actions .btn { flex: 1; min-height: 38px; font-size: 12.5px; }
 
-    /* Empty & Footer */
     .empty {
       grid-column: 1 / -1;
       text-align: center;
@@ -393,19 +331,8 @@
       border: 1px dashed var(--border-strong);
       color: var(--muted);
     }
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 28px 0 40px;
-      color: var(--muted);
-      font-size: 13px;
-    }
-    .footer-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
+    footer { border-top: 1px solid var(--border); padding: 28px 0 40px; color: var(--muted); font-size: 13px; }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
     .toast {
       position: fixed;
       bottom: 24px;
@@ -427,6 +354,10 @@
 
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+    @media (max-width: 520px) {
+      .nav-actions .btn:first-child { display: none; }
+      .grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -452,20 +383,20 @@
       <p class="hero-sub">Curated, fast, auto-updated addons for Styflix on Android &amp; Android TV — covering Movies, TV Series, Anime, Manga, Cartoons, and Live Sports. Preinstalled inside Styflix, or copy any feed below.</p>
 
       <div class="feeds-grid">
-        <button class="feed-card primary" data-copy="https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/repo.json">
+        <button type="button" class="feed-card primary" data-copy="https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/repo.json">
           <span><span class="feed-label">All-in-One Repo</span><span class="feed-meta" id="count-all">Loading...</span></span>
           <span class="feed-copy">Copy URL</span>
         </button>
-        <button class="feed-card" data-copy="https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/repo-movies.json">
-          <span><span class="feed-label">Movies &amp; Series</span><span class="feed-meta">repo-movies.json</span></span>
+        <button type="button" class="feed-card" data-copy="https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/repo-movies.json">
+          <span><span class="feed-label">Movies &amp; Series</span><span class="feed-meta" id="count-movies">repo-movies.json</span></span>
           <span class="feed-copy">Copy</span>
         </button>
-        <button class="feed-card" data-copy="https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/repo-anime.json">
-          <span><span class="feed-label">Anime &amp; Cartoons</span><span class="feed-meta">repo-anime.json</span></span>
+        <button type="button" class="feed-card" data-copy="https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/repo-anime.json">
+          <span><span class="feed-label">Anime &amp; Cartoons</span><span class="feed-meta" id="count-anime">repo-anime.json</span></span>
           <span class="feed-copy">Copy</span>
         </button>
-        <button class="feed-card" data-copy="https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/repo-manga.json">
-          <span><span class="feed-label">Manga Reader</span><span class="feed-meta">repo-manga.json</span></span>
+        <button type="button" class="feed-card" data-copy="https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/repo-manga.json">
+          <span><span class="feed-label">Manga Reader</span><span class="feed-meta" id="count-manga">repo-manga.json</span></span>
           <span class="feed-copy">Copy</span>
         </button>
       </div>
@@ -478,16 +409,16 @@
           <input id="search" class="search-input" type="search" placeholder="Search addons by name, category, or capability..." autocomplete="off" />
           <span class="kbd">/</span>
         </div>
-        <span class="stats-pill" id="stats">0 sources</span>
+        <span class="stats-pill" id="stats">Loading...</span>
       </div>
       <div class="chips" id="chips">
-        <button class="chip active" data-filter="all">All</button>
-        <button class="chip" data-filter="movie">Movies</button>
-        <button class="chip" data-filter="series">Series</button>
-        <button class="chip" data-filter="anime">Anime</button>
-        <button class="chip" data-filter="manga">Manga</button>
-        <button class="chip" data-filter="sports">Sports</button>
-        <button class="chip" data-filter="download">Direct Download</button>
+        <button type="button" class="chip active" data-filter="all">All</button>
+        <button type="button" class="chip" data-filter="movie">Movies</button>
+        <button type="button" class="chip" data-filter="series">Series</button>
+        <button type="button" class="chip" data-filter="anime">Anime</button>
+        <button type="button" class="chip" data-filter="manga">Manga</button>
+        <button type="button" class="chip" data-filter="sports">Sports</button>
+        <button type="button" class="chip" data-filter="download">Direct Download</button>
       </div>
     </section>
 
@@ -508,127 +439,268 @@
   <div class="toast" id="toast" role="status">Copied to clipboard</div>
 
   <script>
-    const grid = document.getElementById('grid');
-    const search = document.getElementById('search');
-    const stats = document.getElementById('stats');
-    const toast = document.getElementById('toast');
-    const chips = [...document.querySelectorAll('.chip')];
-    let addons = [];
-    let filter = 'all';
-    let toastTimer;
+    (function () {
+      const grid = document.getElementById("grid");
+      const search = document.getElementById("search");
+      const stats = document.getElementById("stats");
+      const toast = document.getElementById("toast");
+      const chips = Array.from(document.querySelectorAll(".chip"));
+      let addons = [];
+      let activeFilter = "all";
+      let toastTimer = null;
 
-    function showToast(msg) {
-      toast.textContent = msg;
-      toast.classList.add('show');
-      clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
-    }
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add("show");
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toast.classList.remove("show");
+        }, 2200);
+      }
 
-    async function copyText(text, label) {
-      try {
-        await navigator.clipboard.writeText(text);
-        showToast(label || 'Copied URL!');
-      } catch {
-        const ta = document.createElement('textarea');
+      function fallbackCopy(text) {
+        const ta = document.createElement("textarea");
         ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.top = "-9999px";
+        ta.style.opacity = "0";
         document.body.appendChild(ta);
+        ta.focus();
         ta.select();
-        document.execCommand('copy');
-        ta.remove();
-        showToast(label || 'Copied URL!');
-      }
-    }
-
-    document.querySelectorAll('[data-copy]').forEach(btn => {
-      btn.addEventListener('click', () => copyText(btn.dataset.copy, 'Repo URL copied!'));
-    });
-
-    function fmtBytes(b) {
-      if (!b) return '';
-      return b < 1024 ? b + ' B' : (b / 1024).toFixed(1) + ' KB';
-    }
-
-    function matchesFilter(a) {
-      const q = search.value.trim().toLowerCase();
-      const hay = [a.name, a.slug, a.description, ...(a.types || []), ...(a.capabilities || []), ...(a.languages || [])].join(' ').toLowerCase();
-      if (q && !hay.includes(q)) return false;
-      if (filter === 'all') return true;
-      if (filter === 'download') return Boolean(a.supportsDirectDownload);
-      if (filter === 'sports') return (a.types || []).includes('live') || (a.types || []).includes('sports') || hay.includes('sport') || hay.includes('match');
-      if (filter === 'anime') return (a.types || []).includes('anime') || hay.includes('anime') || hay.includes('toon');
-      if (filter === 'manga') return (a.types || []).includes('manga') || hay.includes('manga') || hay.includes('atsu');
-      return (a.types || []).includes(filter);
-    }
-
-    function render() {
-      const list = addons.filter(matchesFilter);
-      stats.textContent = list.length + (list.length === 1 ? ' source' : ' sources');
-      if (!list.length) {
-        grid.innerHTML = '<div class="empty">No addons match your search. Try another filter.</div>';
-        return;
-      }
-      grid.innerHTML = list.map((a, i) => {
-        const initials = (a.name || '?').split(/\s+/).map(w => w[0]).slice(0, 2).join('').toUpperCase();
-        const logo = a.logoUrl
-          ? '<img src="' + a.logoUrl + '" alt="" loading="lazy" onerror="this.parentNode.textContent='' + initials + ''" />'
-          : initials;
-        const typeTags = (a.types || []).slice(0, 3).map(t => '<span class="tag">' + t + '</span>').join('');
-        const dlTag = a.supportsDirectDownload ? '<span class="tag dl">Download</span>' : '';
-        const langs = (a.languages || []).slice(0, 2).join('/').toUpperCase();
-        const manifest = a.manifestUrl || '';
-        return (
-          '<article class="card" style="animation-delay:' + Math.min(i * 35, 280) + 'ms">' +
-            '<div class="card-head">' +
-              '<div class="addon-icon">' + logo + '</div>' +
-              '<div>' +
-                '<h2 class="addon-title">' + a.name + '</h2>' +
-                '<div class="addon-meta"><span class="ver">v' + (a.version || '1.0') + '</span>' + (langs ? '<span>' + langs + '</span>' : '') + (a.bytes ? '<span>' + fmtBytes(a.bytes) + '</span>' : '') + '</div>' +
-              '</div>' +
-            '</div>' +
-            '<p class="desc">' + (a.description || '') + '</p>' +
-            '<div class="tags">' + typeTags + dlTag + '</div>' +
-            '<div class="card-actions">' +
-              '<button class="btn btn-lime" onclick="copyText('' + manifest + '', '' + a.name.replace(/'/g, '') + ' manifest copied!')">Copy Manifest</button>' +
-              '<a class="btn" href="' + manifest + '" target="_blank" rel="noreferrer">JSON</a>' +
-            '</div>' +
-          '</article>'
-        );
-      }).join('');
-    }
-
-    chips.forEach(c => {
-      c.addEventListener('click', () => {
-        chips.forEach(x => x.classList.remove('active'));
-        c.classList.add('active');
-        filter = c.dataset.filter;
-        render();
-      });
-    });
-
-    search.addEventListener('input', render);
-    window.addEventListener('keydown', e => {
-      if ((e.key === '/' || (e.key === 'k' && (e.metaKey || e.ctrlKey))) && document.activeElement !== search) {
-        e.preventDefault();
-        search.focus();
-      }
-    });
-
-    async function load() {
-      try {
-        let res = await fetch('./addons/index.json', { cache: 'no-store' });
-        if (!res.ok) res = await fetch('./repo.json', { cache: 'no-store' });
-        const data = await res.json();
-        addons = data.addons || [];
-        document.getElementById('count-all').textContent = addons.length + ' addons • repo.json';
-        if (data.generatedAt) {
-          document.getElementById('updated-badge').textContent = 'UPDATED ' + data.generatedAt;
+        ta.setSelectionRange(0, text.length);
+        let ok = false;
+        try {
+          ok = document.execCommand("copy");
+        } catch (e) {
+          ok = false;
         }
-        render();
-      } catch (err) {
-        grid.innerHTML = '<div class="empty">Failed to load repo.json. Please refresh.</div>';
+        document.body.removeChild(ta);
+        return ok;
       }
-    }
-    load();
+
+      async function copyText(text, label, triggerBtn) {
+        let copied = false;
+        if (navigator.clipboard && window.isSecureContext) {
+          try {
+            await navigator.clipboard.writeText(text);
+            copied = true;
+          } catch (e) {
+            copied = fallbackCopy(text);
+          }
+        } else {
+          copied = fallbackCopy(text);
+        }
+        if (copied) {
+          showToast(label || "Copied URL!");
+          if (triggerBtn) {
+            const isFeed = triggerBtn.classList.contains("feed-card");
+            if (isFeed) {
+              const badge = triggerBtn.querySelector(".feed-copy");
+              const prev = badge ? badge.textContent : "";
+              triggerBtn.classList.add("copied");
+              if (badge) badge.textContent = "Copied!";
+              setTimeout(function () {
+                triggerBtn.classList.remove("copied");
+                if (badge) badge.textContent = prev;
+              }, 1600);
+            } else {
+              const prev = triggerBtn.textContent;
+              triggerBtn.classList.add("btn-copied");
+              triggerBtn.textContent = "Copied!";
+              setTimeout(function () {
+                triggerBtn.classList.remove("btn-copied");
+                triggerBtn.textContent = prev;
+              }, 1600);
+            }
+          }
+        } else {
+          showToast("Tap and hold to copy: " + text);
+        }
+      }
+
+      document.querySelectorAll("[data-copy]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          copyText(btn.getAttribute("data-copy") || "", "Repo URL copied!", btn);
+        });
+      });
+
+      function fmtBytes(b) {
+        if (!b || b <= 0) return "";
+        return b < 1024 ? b + " B" : (b / 1024).toFixed(1) + " KB";
+      }
+
+      function getInitials(name) {
+        return String(name || "?")
+          .trim()
+          .split(/\s+/)
+          .map(function (w) { return w ? w[0] : ""; })
+          .join("")
+          .slice(0, 2)
+          .toUpperCase() || "?";
+      }
+
+      function matchesFilter(a) {
+        const q = search.value.trim().toLowerCase();
+        const types = Array.isArray(a.types) ? a.types.map(function (t) { return String(t).toLowerCase(); }) : [];
+        const caps = Array.isArray(a.capabilities) ? a.capabilities.map(function (t) { return String(t).toLowerCase(); }) : [];
+        const langs = Array.isArray(a.languages) ? a.languages.map(function (t) { return String(t).toLowerCase(); }) : [];
+        const hay = [a.name || "", a.slug || "", a.description || ""].concat(types, caps, langs).join(" ").toLowerCase();
+        if (q && hay.indexOf(q) === -1) return false;
+        if (activeFilter === "all") return true;
+        if (activeFilter === "download") return Boolean(a.supportsDirectDownload);
+        if (activeFilter === "sports") return types.indexOf("live") !== -1 || types.indexOf("sports") !== -1 || hay.indexOf("sport") !== -1 || hay.indexOf("match") !== -1;
+        if (activeFilter === "anime") return types.indexOf("anime") !== -1 || hay.indexOf("anime") !== -1 || hay.indexOf("toon") !== -1;
+        if (activeFilter === "manga") return types.indexOf("manga") !== -1 || hay.indexOf("manga") !== -1 || hay.indexOf("atsu") !== -1;
+        return types.indexOf(activeFilter) !== -1;
+      }
+
+      function makeEl(tag, className, text) {
+        const el = document.createElement(tag);
+        if (className) el.className = className;
+        if (text !== undefined && text !== null) el.textContent = text;
+        return el;
+      }
+
+      function render() {
+        const list = addons.filter(matchesFilter);
+        stats.textContent = list.length + (list.length === 1 ? " source" : " sources");
+        grid.innerHTML = "";
+
+        if (!list.length) {
+          grid.appendChild(makeEl("div", "empty", "No addons match your search. Try another filter."));
+          return;
+        }
+
+        const frag = document.createDocumentFragment();
+        list.forEach(function (a, i) {
+          const card = makeEl("article", "card");
+          card.style.animationDelay = Math.min(i * 30, 260) + "ms";
+
+          const head = makeEl("div", "card-head");
+          const iconBox = makeEl("div", "addon-icon");
+          const initials = getInitials(a.name);
+          if (a.logoUrl) {
+            const img = document.createElement("img");
+            img.src = a.logoUrl;
+            img.alt = "";
+            img.loading = "lazy";
+            img.addEventListener("error", function () {
+              iconBox.textContent = initials;
+            });
+            iconBox.appendChild(img);
+          } else {
+            iconBox.textContent = initials;
+          }
+
+          const titleWrap = makeEl("div");
+          titleWrap.appendChild(makeEl("h2", "addon-title", a.name || a.slug || "Addon"));
+
+          const meta = makeEl("div", "addon-meta");
+          meta.appendChild(makeEl("span", "ver", "v" + (a.version || "1.0")));
+          const langs = Array.isArray(a.languages) ? a.languages.slice(0, 2).join("/").toUpperCase() : "";
+          if (langs) meta.appendChild(makeEl("span", "", langs));
+          const sz = fmtBytes(a.bytes);
+          if (sz) meta.appendChild(makeEl("span", "", sz));
+          titleWrap.appendChild(meta);
+
+          head.appendChild(iconBox);
+          head.appendChild(titleWrap);
+          card.appendChild(head);
+
+          card.appendChild(makeEl("p", "desc", a.description || ""));
+
+          const tags = makeEl("div", "tags");
+          const types = Array.isArray(a.types) ? a.types.slice(0, 3) : [];
+          types.forEach(function (t) {
+            tags.appendChild(makeEl("span", "tag", t));
+          });
+          if (a.supportsDirectDownload) {
+            tags.appendChild(makeEl("span", "tag dl", "Download"));
+          }
+          if (a.skipTimings) {
+            tags.appendChild(makeEl("span", "tag", "Skip timings"));
+          }
+          card.appendChild(tags);
+
+          const actions = makeEl("div", "card-actions");
+          const manifestUrl = a.manifestUrl || "";
+
+          const copyBtn = makeEl("button", "btn btn-lime", "Copy Manifest");
+          copyBtn.type = "button";
+          copyBtn.addEventListener("click", function () {
+            copyText(manifestUrl, (a.name || "Addon") + " manifest copied!", copyBtn);
+          });
+          actions.appendChild(copyBtn);
+
+          if (a.providerUrl) {
+            const provBtn = makeEl("button", "btn", "Copy JS");
+            provBtn.type = "button";
+            provBtn.addEventListener("click", function () {
+              copyText(a.providerUrl, (a.name || "Addon") + " provider.js copied!", provBtn);
+            });
+            actions.appendChild(provBtn);
+          }
+
+          const jsonLink = document.createElement("a");
+          jsonLink.className = "btn";
+          jsonLink.href = manifestUrl || "#";
+          jsonLink.target = "_blank";
+          jsonLink.rel = "noreferrer";
+          jsonLink.textContent = "JSON";
+          actions.appendChild(jsonLink);
+
+          card.appendChild(actions);
+          frag.appendChild(card);
+        });
+
+        grid.appendChild(frag);
+      }
+
+      chips.forEach(function (c) {
+        c.addEventListener("click", function () {
+          chips.forEach(function (x) { x.classList.remove("active"); });
+          c.classList.add("active");
+          activeFilter = c.getAttribute("data-filter") || "all";
+          render();
+        });
+      });
+
+      search.addEventListener("input", render);
+      window.addEventListener("keydown", function (e) {
+        if ((e.key === "/" || (e.key === "k" && (e.metaKey || e.ctrlKey))) && document.activeElement !== search) {
+          e.preventDefault();
+          search.focus();
+        }
+      });
+
+      async function load() {
+        const sources = ["./addons/index.json", "./repo.json"];
+        for (let i = 0; i < sources.length; i++) {
+          try {
+            const res = await fetch(sources[i], { cache: "no-store" });
+            if (!res.ok) continue;
+            const data = await res.json();
+            if (Array.isArray(data.addons) && data.addons.length > 0) {
+              addons = data.addons;
+              document.getElementById("count-all").textContent = addons.length + " addons • repo.json";
+              if (data.generatedAt) {
+                document.getElementById("updated-badge").textContent = "UPDATED " + data.generatedAt;
+              }
+              render();
+              return;
+            }
+          } catch (err) {
+            console.warn("Failed loading", sources[i], err);
+          }
+        }
+        stats.textContent = "Error";
+        grid.innerHTML = "";
+        grid.appendChild(makeEl("div", "empty", "Could not load addon registry. Please refresh the page."));
+      }
+
+      load();
+    })();
   </script>
 </body>
 </html>
