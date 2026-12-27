@@ -378,7 +378,9 @@ function collectPages(chapterUrl) {
 
 function getPages(chapterUrl) {
   return collectPages(chapterUrl).then(function (l) {
-    return { images: l };
+    var out = [];
+    for (var i = 0; i < l.length; i++) out.push({ url: l[i], index: i, headers: CFG.imageHeaders });
+    return out;
   });
 }
 

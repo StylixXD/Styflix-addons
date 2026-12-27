@@ -36,7 +36,7 @@ function _domains() {
 function getInfo() {
   return {
     name: 'HDHub4u', lang: 'hi', baseUrl: FALLBACK,
-    logo: 'https://raw.githubusercontent.com/Ayush9942/Aperture-addons-/main/addons/hdhub4u/logo.png',
+    logo: 'https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/hdhub4u/logo.png',
     type: 'movie', version: '1.5',
     skipTimings: {
       provider: 'theintrodb',

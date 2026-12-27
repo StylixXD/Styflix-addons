@@ -161,7 +161,7 @@ function collectPages(chapterUrl) {
 }
 
 function getPages(chapterUrl) {
-  return collectPages(chapterUrl).then(function (images) { return { images: images }; });
+  return collectPages(chapterUrl).then(function (images) { var out = []; for (var i = 0; i < images.length; i++) out.push({ url: images[i], index: i, headers: IMG_HDRS }); return out; });
 }
 
 function getStreams(chapterUrl) {

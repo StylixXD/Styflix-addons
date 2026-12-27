@@ -35,7 +35,7 @@ function _main() {
 function getInfo() {
   return {
     name: 'MultiMovies', lang: 'hi', baseUrl: DEFAULT_MAIN,
-    logo: 'https://raw.githubusercontent.com/Ayush9942/Aperture-addons-/main/addons/multimovies/logo.png',
+    logo: 'https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/multimovies/logo.png',
     type: 'movie', version: '1.3',
     skipTimings: {
       provider: 'theintrodb',

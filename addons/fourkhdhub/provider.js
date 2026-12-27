@@ -34,7 +34,7 @@ function _domains() {
 function getInfo() {
   return {
     name: '4K HDHub', lang: 'en', baseUrl: 'https://4khdhub.link',
-    logo: 'https://raw.githubusercontent.com/Ayush9942/Aperture-addons-/main/addons/fourkhdhub/logo.png',
+    logo: 'https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/fourkhdhub/logo.png',
     type: 'movie', version: '1.5',
     skipTimings: {
       provider: 'theintrodb',

@@ -1,7 +1,7 @@
 {
   "id": "com.aperture.provider.mangapill",
   "name": "MangaPill",
-  "version": "1.1",
+  "version": "1.2",
   "description": "Fast, clean manga reader \u2014 trending and recently updated manga with full chapter lists and crisp page viewer.",
   "type": "PROVIDER_REPO",
   "ecosystem": "aperture",

@@ -11,7 +11,7 @@ var BASE = 'https://anipm.pk';
 var EMBED_BASE = 'https://embed.settlar.io';
 var ANILIST_GQL = 'https://graphql.anilist.co';
 var REFERER = 'https://anipm.pk/';
-var LOGO_URL = 'https://raw.githubusercontent.com/Ayush9942/Aperture-addons-/main/addons/anipm-redesign/logo.png';
+var LOGO_URL = 'https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/anipm-redesign/logo.png';
 var UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 var SEASON_SIZE = 12;
 var SOURCE_ID = (typeof __SOURCE_ID !== 'undefined' && __SOURCE_ID) ? String(__SOURCE_ID) : 'anipm-redesign';

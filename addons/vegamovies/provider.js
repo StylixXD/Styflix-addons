@@ -35,7 +35,7 @@ function _domains() {
 function getInfo() {
   return {
     name: 'VegaMovies', lang: 'hi', baseUrl: DEFAULT_MAIN,
-    logo: 'https://raw.githubusercontent.com/Ayush9942/Aperture-addons-/main/addons/vegamovies/logo.png',
+    logo: 'https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/vegamovies/logo.png',
     type: 'movie', version: '1.4',
     skipTimings: {
       provider: 'theintrodb',

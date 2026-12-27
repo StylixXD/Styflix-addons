@@ -1,50 +1,14 @@
 {
-  "id": "com.aperture.addons.anime",
+  "id": "com.stylixxd.addons.repo-anime",
   "name": "Styflix Anime Repo",
-  "description": "Anime repository feed for Styflix on Android.",
-  "version": "1.0",
+  "description": "Anime addons for Styflix.",
+  "version": "1.2",
   "manifestVersion": 1,
   "url": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/repo-anime.json",
   "website": "https://github.com/StylixXD/Styflix-addons",
   "generatedAt": "2026-12-27",
-  "count": 5,
+  "count": 4,
   "addons": [
-    {
-      "slug": "anipm-redesign",
-      "id": "com.aperture.provider.anipm-redesign",
-      "name": "Anipm Redesign",
-      "version": "1.4",
-      "description": "Anime catalog from anipm.pk with season-grouped episodes, direct HLS/MP4 playback, subtitles, and AniSkip OP/ED timings.",
-      "type": "PROVIDER_REPO",
-      "ecosystem": "aperture",
-      "logoUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/anipm-redesign/logo.png",
-      "manifestUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/anipm-redesign/manifest.json",
-      "providerUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/anipm-redesign/provider.js",
-      "types": [
-        "anime"
-      ],
-      "languages": [
-        "en"
-      ],
-      "capabilities": [
-        "catalog",
-        "meta",
-        "stream",
-        "providers",
-        "subtitles",
-        "skip_segments"
-      ],
-      "supportsDirectDownload": true,
-      "safetyParam": null,
-      "skipTimings": {
-        "provider": "aniskip",
-        "baseUrl": "https://api.aniskip.com/v2",
-        "pathTemplate": "/skip-times/{malId}/{episode}?types[]=op&types[]=ed&episodeLength=0",
-        "idSource": "malId"
-      },
-      "bytes": 1703,
-      "format": "js"
-    },
     {
       "slug": "toonplay",
       "id": "com.aperture.provider.toonplay",
@@ -76,7 +40,8 @@
       "supportsDirectDownload": true,
       "safetyParam": null,
       "skipTimings": null,
-      "bytes": 1423,
+      "bytes": 8796,
+      "contentType": "movie",
       "catalogs": [
         {
           "type": "anime",
@@ -115,7 +80,8 @@
       "supportsDirectDownload": true,
       "safetyParam": null,
       "skipTimings": null,
-      "bytes": 1374,
+      "bytes": 8721,
+      "contentType": "movie",
       "catalogs": [
         {
           "type": "anime",
@@ -152,7 +118,8 @@
       "supportsDirectDownload": true,
       "safetyParam": null,
       "skipTimings": null,
-      "bytes": 1291,
+      "bytes": 13737,
+      "contentType": "movie",
       "catalogs": [
         {
           "type": "anime",
@@ -189,7 +156,8 @@
       "supportsDirectDownload": true,
       "safetyParam": null,
       "skipTimings": null,
-      "bytes": 1238,
+      "bytes": 8732,
+      "contentType": "movie",
       "catalogs": [
         {
           "type": "anime",

@@ -1,14 +1,148 @@
 {
-  "id": "com.aperture.addons.manga",
+  "id": "com.stylixxd.addons.repo-manga",
   "name": "Styflix Manga Repo",
-  "description": "Manga and comics repository feed for Styflix on Android.",
-  "version": "1.0",
+  "description": "Manga addons for Styflix.",
+  "version": "1.2",
   "manifestVersion": 1,
   "url": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/repo-manga.json",
   "website": "https://github.com/StylixXD/Styflix-addons",
   "generatedAt": "2026-12-27",
   "count": 4,
   "addons": [
+    {
+      "slug": "mangadex",
+      "id": "com.aperture.provider.mangadex",
+      "name": "MangaDex",
+      "version": "1.2",
+      "description": "Official MangaDex public REST API \u2014 safe & suggestive English manga with popular, latest, and top-rated catalogs, chapters, and pages.",
+      "type": "PROVIDER_REPO",
+      "ecosystem": "aperture",
+      "logoUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangadex/logo.png",
+      "manifestUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangadex/manifest.json",
+      "providerUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangadex/provider.js",
+      "types": [
+        "manga"
+      ],
+      "languages": [
+        "en"
+      ],
+      "capabilities": [
+        "catalog",
+        "meta",
+        "chapters",
+        "pages",
+        "providers"
+      ],
+      "supportsDirectDownload": true,
+      "safetyParam": null,
+      "skipTimings": null,
+      "bytes": 9266,
+      "contentType": "manga",
+      "catalogs": [
+        {
+          "type": "manga",
+          "id": "md_popular",
+          "name": "Most Followed"
+        },
+        {
+          "type": "manga",
+          "id": "md_latest",
+          "name": "Latest Updates"
+        },
+        {
+          "type": "manga",
+          "id": "md_top",
+          "name": "Top Rated Manga"
+        }
+      ],
+      "format": "js"
+    },
+    {
+      "slug": "mangapill",
+      "id": "com.aperture.provider.mangapill",
+      "name": "MangaPill",
+      "version": "1.2",
+      "description": "Fast, clean manga reader \u2014 trending and recently updated manga with full chapter lists and crisp page viewer.",
+      "type": "PROVIDER_REPO",
+      "ecosystem": "aperture",
+      "logoUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangapill/logo.png",
+      "manifestUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangapill/manifest.json",
+      "providerUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangapill/provider.js",
+      "types": [
+        "manga"
+      ],
+      "languages": [
+        "en"
+      ],
+      "capabilities": [
+        "catalog",
+        "meta",
+        "chapters",
+        "pages",
+        "providers"
+      ],
+      "supportsDirectDownload": true,
+      "safetyParam": null,
+      "skipTimings": null,
+      "bytes": 7255,
+      "contentType": "manga",
+      "catalogs": [
+        {
+          "type": "manga",
+          "id": "mp_trending",
+          "name": "Trending Manga"
+        },
+        {
+          "type": "manga",
+          "id": "mp_recent",
+          "name": "Recently Updated"
+        }
+      ],
+      "format": "js"
+    },
+    {
+      "slug": "mangakatana",
+      "id": "com.aperture.provider.mangakatana",
+      "name": "MangaKatana",
+      "version": "1.2",
+      "description": "Manga & manhwa reader \u2014 huge English library with popular and latest catalogs, fast chapter lists, and direct page viewer.",
+      "type": "PROVIDER_REPO",
+      "ecosystem": "aperture",
+      "logoUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangakatana/logo.png",
+      "manifestUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangakatana/manifest.json",
+      "providerUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangakatana/provider.js",
+      "types": [
+        "manga"
+      ],
+      "languages": [
+        "en"
+      ],
+      "capabilities": [
+        "catalog",
+        "meta",
+        "chapters",
+        "pages",
+        "providers"
+      ],
+      "supportsDirectDownload": true,
+      "safetyParam": null,
+      "skipTimings": null,
+      "bytes": 6094,
+      "contentType": "manga",
+      "catalogs": [
+        {
+          "type": "manga",
+          "id": "mk_popular",
+          "name": "Popular Manga"
+        },
+        {
+          "type": "manga",
+          "id": "mk_latest",
+          "name": "Latest Chapters"
+        }
+      ],
+      "format": "js"
+    },
     {
       "slug": "atsu",
       "id": "com.aperture.provider.atsu",
@@ -37,7 +171,7 @@
       "supportsDirectDownload": true,
       "safetyParam": null,
       "skipTimings": null,
-      "bytes": 1754,
+      "bytes": 12285,
       "contentType": "manga",
       "catalogs": [
         {
@@ -54,140 +188,6 @@
           "type": "novel",
           "id": "atsu_novels",
           "name": "Novels"
-        }
-      ],
-      "format": "js"
-    },
-    {
-      "slug": "mangadex",
-      "id": "com.aperture.provider.mangadex",
-      "name": "MangaDex",
-      "version": "1.1",
-      "description": "Official MangaDex public REST API \u2014 safe & suggestive English manga with popular, latest, and top-rated catalogs, chapters, and pages.",
-      "type": "PROVIDER_REPO",
-      "ecosystem": "aperture",
-      "logoUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangadex/logo.png",
-      "manifestUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangadex/manifest.json",
-      "providerUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangadex/provider.js",
-      "types": [
-        "manga"
-      ],
-      "languages": [
-        "en"
-      ],
-      "capabilities": [
-        "catalog",
-        "meta",
-        "chapters",
-        "pages",
-        "providers"
-      ],
-      "supportsDirectDownload": true,
-      "safetyParam": null,
-      "skipTimings": null,
-      "bytes": 9168,
-      "contentType": "manga",
-      "catalogs": [
-        {
-          "type": "manga",
-          "id": "md_popular",
-          "name": "Most Followed"
-        },
-        {
-          "type": "manga",
-          "id": "md_latest",
-          "name": "Latest Updates"
-        },
-        {
-          "type": "manga",
-          "id": "md_top",
-          "name": "Top Rated Manga"
-        }
-      ],
-      "format": "js"
-    },
-    {
-      "slug": "mangapill",
-      "id": "com.aperture.provider.mangapill",
-      "name": "MangaPill",
-      "version": "1.1",
-      "description": "Fast, clean manga reader \u2014 trending and recently updated manga with full chapter lists and crisp page viewer.",
-      "type": "PROVIDER_REPO",
-      "ecosystem": "aperture",
-      "logoUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangapill/logo.png",
-      "manifestUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangapill/manifest.json",
-      "providerUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangapill/provider.js",
-      "types": [
-        "manga"
-      ],
-      "languages": [
-        "en"
-      ],
-      "capabilities": [
-        "catalog",
-        "meta",
-        "chapters",
-        "pages",
-        "providers"
-      ],
-      "supportsDirectDownload": true,
-      "safetyParam": null,
-      "skipTimings": null,
-      "bytes": 7157,
-      "contentType": "manga",
-      "catalogs": [
-        {
-          "type": "manga",
-          "id": "mp_trending",
-          "name": "Trending Manga"
-        },
-        {
-          "type": "manga",
-          "id": "mp_recent",
-          "name": "Recently Updated"
-        }
-      ],
-      "format": "js"
-    },
-    {
-      "slug": "mangakatana",
-      "id": "com.aperture.provider.mangakatana",
-      "name": "MangaKatana",
-      "version": "1.1",
-      "description": "Manga & manhwa reader \u2014 huge English library with popular and latest catalogs, fast chapter lists, and direct page viewer.",
-      "type": "PROVIDER_REPO",
-      "ecosystem": "aperture",
-      "logoUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangakatana/logo.png",
-      "manifestUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangakatana/manifest.json",
-      "providerUrl": "https://raw.githubusercontent.com/StylixXD/Styflix-addons/main/addons/mangakatana/provider.js",
-      "types": [
-        "manga"
-      ],
-      "languages": [
-        "en"
-      ],
-      "capabilities": [
-        "catalog",
-        "meta",
-        "chapters",
-        "pages",
-        "providers"
-      ],
-      "supportsDirectDownload": true,
-      "safetyParam": null,
-      "skipTimings": null,
-      "bytes": 5996,
-      "contentType": "manga",
-      "catalogs": [
-        {
-          "type": "manga",
-          "id": "mk_popular",
-          "name": "Popular Manga"
-        },
-        {
-          "type": "manga",
-          "id": "mk_latest",
-          "name": "Latest Chapters"
         }
       ],
       "format": "js"
